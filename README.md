@@ -207,6 +207,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0086-partition-list](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0086-partition-list) |
 | [0088-merge-sorted-array](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0088-merge-sorted-array) |
 | [0202-happy-number](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0202-happy-number) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
 | [0658-find-k-closest-elements](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0658-find-k-closest-elements) |
 | [1768-merge-strings-alternately](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1768-merge-strings-alternately) |
 ## Sorting
@@ -319,6 +320,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0028-find-the-index-of-the-first-occurrence-in-a-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0028-find-the-index-of-the-first-occurrence-in-a-string) |
 | [0058-length-of-last-word](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0058-length-of-last-word) |
 | [0242-valid-anagram](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0242-valid-anagram) |
+| [0345-reverse-vowels-of-a-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
 | [0409-longest-palindrome](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0412-fizz-buzz) |
