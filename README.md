@@ -210,6 +210,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0202-happy-number](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0202-happy-number) |
 | [0283-move-zeroes](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
+| [0392-is-subsequence](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0392-is-subsequence) |
 | [0658-find-k-closest-elements](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0658-find-k-closest-elements) |
 | [1768-merge-strings-alternately](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1768-merge-strings-alternately) |
 ## Sorting
@@ -324,6 +325,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0242-valid-anagram](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0242-valid-anagram) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
 | [0387-first-unique-character-in-a-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0387-first-unique-character-in-a-string) |
+| [0392-is-subsequence](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0412-fizz-buzz) |
 | [0678-valid-parenthesis-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0678-valid-parenthesis-string) |
@@ -372,6 +374,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0005-longest-palindromic-substring](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0005-longest-palindromic-substring) |
 | [0022-generate-parentheses](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0022-generate-parentheses) |
 | [0055-jump-game](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0055-jump-game) |
+| [0392-is-subsequence](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0392-is-subsequence) |
 | [0678-valid-parenthesis-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0678-valid-parenthesis-string) |
 | [1024-video-stitching](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1024-video-stitching) |
 | [3882-minimum-xor-path-in-a-grid](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/3882-minimum-xor-path-in-a-grid) |
