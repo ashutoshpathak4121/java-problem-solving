@@ -409,6 +409,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0513-find-bottom-left-tree-value](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0617-merge-two-binary-trees) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0700-search-in-a-binary-search-tree) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -468,6 +469,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0513-find-bottom-left-tree-value](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0513-find-bottom-left-tree-value) |
 | [0543-diameter-of-binary-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0617-merge-two-binary-trees) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0700-search-in-a-binary-search-tree) |
 ## Design
 |  |
 | ------- |
@@ -503,6 +505,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | ------- |
 | [0230-kth-smallest-element-in-a-bst](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
+| [0700-search-in-a-binary-search-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0700-search-in-a-binary-search-tree) |
 ## Binary Lifting
 |  |
 | ------- |
