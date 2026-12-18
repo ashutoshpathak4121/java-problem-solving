@@ -410,6 +410,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0543-diameter-of-binary-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0700-search-in-a-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0872-leaf-similar-trees) |
 ## Depth-First Search
 |  |
 | ------- |
@@ -431,6 +432,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0617-merge-two-binary-trees](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0617-merge-two-binary-trees) |
 | [0743-network-delay-time](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0743-network-delay-time) |
 | [0841-keys-and-rooms](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0841-keys-and-rooms) |
+| [0872-leaf-similar-trees](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0872-leaf-similar-trees) |
 | [1267-count-servers-that-communicate](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1267-count-servers-that-communicate) |
 ## Breadth-First Search
 |  |
@@ -470,6 +472,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0543-diameter-of-binary-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0543-diameter-of-binary-tree) |
 | [0617-merge-two-binary-trees](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0617-merge-two-binary-trees) |
 | [0700-search-in-a-binary-search-tree](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0700-search-in-a-binary-search-tree) |
+| [0872-leaf-similar-trees](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0872-leaf-similar-trees) |
 ## Design
 |  |
 | ------- |
