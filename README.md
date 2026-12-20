@@ -186,6 +186,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [1672-richest-customer-wealth](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1672-richest-customer-wealth) |
 | [1732-find-the-highest-altitude](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1732-find-the-highest-altitude) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2778-sum-of-squares-of-special-elements](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/2778-sum-of-squares-of-special-elements) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
@@ -293,6 +294,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0621-task-scheduler](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0621-task-scheduler) |
 | [0997-find-the-town-judge](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0997-find-the-town-judge) |
 | [1207-unique-number-of-occurrences](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1207-unique-number-of-occurrences) |
+| [2215-find-the-difference-of-two-arrays](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/2215-find-the-difference-of-two-arrays) |
 | [2913-subarrays-distinct-element-sum-of-squares-i](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/2913-subarrays-distinct-element-sum-of-squares-i) |
 ## Divide and Conquer
 |  |
