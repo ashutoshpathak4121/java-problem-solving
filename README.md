@@ -218,6 +218,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0283-move-zeroes](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0283-move-zeroes) |
 | [0345-reverse-vowels-of-a-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0345-reverse-vowels-of-a-string) |
 | [0392-is-subsequence](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0392-is-subsequence) |
+| [0443-string-compression](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0443-string-compression) |
 | [0658-find-k-closest-elements](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0658-find-k-closest-elements) |
 | [1679-max-number-of-k-sum-pairs](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1679-max-number-of-k-sum-pairs) |
 | [1768-merge-strings-alternately](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1768-merge-strings-alternately) |
@@ -341,6 +342,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0392-is-subsequence](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0392-is-subsequence) |
 | [0409-longest-palindrome](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0409-longest-palindrome) |
 | [0412-fizz-buzz](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0412-fizz-buzz) |
+| [0443-string-compression](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0443-string-compression) |
 | [0678-valid-parenthesis-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0678-valid-parenthesis-string) |
 | [0856-score-of-parentheses](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0856-score-of-parentheses) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
