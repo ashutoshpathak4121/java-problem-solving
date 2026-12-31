@@ -167,6 +167,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | [0238-product-of-array-except-self](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0238-product-of-array-except-self) |
 | [0268-missing-number](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0268-missing-number) |
 | [0283-move-zeroes](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0283-move-zeroes) |
+| [0334-increasing-triplet-subsequence](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0334-increasing-triplet-subsequence) |
 | [0347-top-k-frequent-elements](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0347-top-k-frequent-elements) |
 | [0378-kth-smallest-element-in-a-sorted-matrix](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0378-kth-smallest-element-in-a-sorted-matrix) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -278,6 +279,7 @@ If you find this repository useful, feel free to ⭐ the repository.
 | ------- |
 | [0011-container-with-most-water](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0011-container-with-most-water) |
 | [0055-jump-game](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0055-jump-game) |
+| [0334-increasing-triplet-subsequence](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0334-increasing-triplet-subsequence) |
 | [0409-longest-palindrome](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0409-longest-palindrome) |
 | [0605-can-place-flowers](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0605-can-place-flowers) |
 | [0621-task-scheduler](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0621-task-scheduler) |
@@ -652,4 +654,8 @@ If you find this repository useful, feel free to ⭐ the repository.
 |  |
 | ------- |
 | [1071-greatest-common-divisor-of-strings](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/1071-greatest-common-divisor-of-strings) |
+## Longest Increasing Subsequence
+|  |
+| ------- |
+| [0334-increasing-triplet-subsequence](https://github.com/ashutoshpathak4121/java-problem-solving/tree/master/0334-increasing-triplet-subsequence) |
 <!---LeetCode Topics End-->
